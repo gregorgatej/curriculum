@@ -2,7 +2,7 @@
 
 You are already familiar with Ruby blocks from the [Basic Enumerable Methods](https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-programming/lessons/basic-enumerable-methods) lesson from earlier. But there is more depth to blocks than we've covered, so this lesson will dive deeper. Blocks are such a fundamental part of Ruby that you should get to know them inside out.
 
-A very quick recap of the basics that you should already be familiar with...
+A very quick recap [[let's say here's a typo]] of the basics that you should already be familiar with...
 
 <span id="block-basics">A block can be declared as a single-line or multi-line block. Ruby convention is to use `{}` for single-line blocks and `do..end` for multi-line blocks. You can pass parameters to a block by defining them inside pipes, i.e. `|arg1, arg2|`. You'll already know both forms from working with enumerable methods.</span>
 
